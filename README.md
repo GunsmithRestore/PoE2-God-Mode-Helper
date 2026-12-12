@@ -1,8 +1,8 @@
-# PoE2 God Mode Helper
+# Path of Exile 2 God Mode Helper
 
 Download: soon
 
-Survivability helper for PoE2: auto potion, dodge timing and ground effect warning.
+Survivability helper for Path of Exile 2: auto potion, dodge timing and ground effect warning.
 
 Ground effects under the player get an outline, dodge fires on the warning tone.
 
